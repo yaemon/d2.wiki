@@ -6,4 +6,4 @@
 * * IE では見えないようだが対応する気はない <i>しらん</i>
 * <strike>それ以外のバグ報告はこちらに、と Issue で報告してもらいたい旨を表記　（どこに？）</strike> README.md で対応
 * <strike>それ以前に**master/origin にcommit しないと** 、このサーヴァで公開はできない</strike> done
-* <strike>index.html には日付・公開日が入っているので keyword 埋め込みで対応予定</strike>README.md へのリンクに置き換えた(index2 未処理)
+* <strike>index.html には日付・公開日が入っているので keyword 埋め込みで対応予定</strike>README.md へのリンクに置き換えた
