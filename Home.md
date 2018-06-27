@@ -2,6 +2,7 @@
   * [オリジナルソース](https://github.com/r-jp/d2)
   * [ゲーム公式](https://d2-megaten-l.sega.jp/)
   * [霊鳥追加後の合体表予告](https://d2-megaten-l.sega.jp/news/detail/046860.html) 
+  * [龍神追加後の合体表予告](https://d2-megaten-l.sega.jp/news/detail/053277.html)
 ## 変遷
   * ChangeLog
      * [最新(ソースコード内文書)](https://github.com/yaemon/d2/blob/master/ChangeLog.md)
